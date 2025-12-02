@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+requests
+qdrant-client>=1.6.0
+python-dotenv
+pydantic
+numpy
+sentence-transformers>=2.2

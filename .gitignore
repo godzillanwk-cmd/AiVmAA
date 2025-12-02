@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+.env.*
+*.egg-info
+
+# Node
+node_modules/
+build/
+dist/
+
+# OS
+.DS_Store
